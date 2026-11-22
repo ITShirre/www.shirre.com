@@ -216,3 +216,7 @@
     .m9-page .m9-setup-split { grid-template-columns: minmax(0, 300px) 1fr; }
     .m9-page .m9-setup-split .m9-photo img { aspect-ratio: 3 / 4; }
     @media (max-width: 960px) { .m9-page .m9-setup-split { grid-template-columns: 1fr; } .m9-page .m9-setup-split .m9-photo { max-width: 300px; } }
+
+    /* Footnote for M9-class comparison (12.8 px, same as .m9-note) */
+    .m9-page .m9-fn { font-size: 12.8px; line-height: 1.45; color: var(--m9-muted); max-width: 736px; margin: -12px 0 25.6px; }
+    .m9-page .m9-card .m9-fn { margin: 10px 0 0; }

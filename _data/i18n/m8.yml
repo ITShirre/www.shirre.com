@@ -19,7 +19,7 @@ en:
   tab_rl: '>Return loss &amp; TDR<'
   tab_dk: '>Dk stability<'
   tab_eye: '>Eye diagrams<'
-  tab_eye_k: '>53 GBd open<'
+  tab_eye_k: '>53 GBd open (sim.)<'
   fx_label: '>Test vehicle<'
   fx_h: '>Test-fixture board<'
   fx_lede: 'A two-part board that reflects a real link: a CPC 112G MB side and a CPC 112G plug side.'
@@ -58,7 +58,7 @@ en:
   th_coupon: <th scope="col">Coupon</th>
   th_length: <th scope="col">Length</th>
   th_check: <th scope="col">File check</th>
-  il_lede: Both lengths already de-embedded; line loss from the 76 − 38 mm length difference (eigen). Span shown to 40 GHz.
+  il_lede: Line insertion loss per inch extracted by the two-length (ΔL) eigenvalue method (L76 − L38). Span shown to 40 GHz. Coupon SDD21 values below are measured, including fixtures and connectors.
   il_h: '>Differential insertion loss<'
   il_aria: aria-label="Open insertion loss chart full size"
   il_alt: Differential insertion loss SDD21 versus frequency to 40 GHz for L38, L76a and L76b. Line loss 0.74 dB/inch at 26.5 GHz and 0.97 dB/inch at 40 GHz.
@@ -69,7 +69,7 @@ en:
   il_li1: Coupons L38 (38 mm), L76a and L76b (76 mm).
   il_li2: L76a and L76b track closely across the band.
   il_li3: Measured on R&amp;S ZNA67.
-  il_more: 'More data: measured SDD21 per coupon'
+  il_more: 'More data: measured SDD21 per coupon, including fixtures and connectors'
   rl_label: Measured · SDD11 / SDD22 · TDR
   il_label: Measured · SDD21
   rl_h: '>Return loss and differential impedance<'
@@ -102,16 +102,16 @@ en:
   dk_hl: The rise below ~3 GHz is mostly copper skin-effect inductance; after correction, Dk stays flat.
   eye_label: Simulated from measured S-parameters
   eye_h: '>Eye diagrams at 53 GBd<'
-  eye_lede: 76 mm from measured S-parameters; 250 mm is a line-only <strong>projection</strong>, not a measurement.
-  eye_tag_m: Measured · 76 mm<
+  eye_lede: Simulated eyes from measured 76 mm S-parameters, including fixtures and connectors; 250 mm is a line-only <strong>projection</strong>, not a measurement.
+  eye_tag_m: Simulation · 76 mm measured channel<
   eye_aria1: aria-label="Open 76 mm eye diagrams full size"
   eye_alt1: 'Simulated eye diagrams from measured 76 mm S-parameters, no equalization: NRZ 53 Gb/s, PAM3 about 84 Gb/s and PAM4 106 Gb/s, all open.'
-  eye_cap1: '76 mm measured, connectors and fixture included. SDD21 @ 26.5 GHz: −2.8 dB. No EQ.'
+  eye_cap1: 'Measured 76 mm channel, including fixtures and connectors. SDD21 @ 26.5 GHz: −2.8 dB. Simulated eye from measured 76 mm S-parameters, no EQ.'
   eye_tag_p: Projection · 250 mm line only<
   eye_aria2: aria-label="Open 250 mm projected eye diagrams full size"
   eye_alt2: 'Projected eye diagrams for a 250 mm line only, with 3-tap transmit FFE: NRZ, PAM3 and PAM4 eyes open.'
-  eye_cap2: 'PROJECTED, not measured: 250 mm line only, de-embedded loss model. SDD21 @ 26.5 GHz: −7.3 dB. 3-tap Tx FFE [−0.04, 0.79, −0.17].'
-  eye_li1: '<b>76 mm measured, no EQ: all eyes open</b>: NRZ 53 Gb/s EH ≈ 698 mV / EW 0.91 UI.'
+  eye_cap2: 'PROJECTED, not measured: 250 mm line body only, from the two-length (ΔL) loss model. SDD21 @ 26.5 GHz: −7.3 dB. Connectors and fixtures not included. 3-tap Tx FFE [−0.04, 0.79, −0.17].'
+  eye_li1: '<b>Simulated from measured 76 mm S-parameters, no EQ: all eyes open</b>: NRZ 53 Gb/s EH ≈ 698 mV / EW 0.91 UI.'
   eye_li2: '<b>250 mm projection, 3-tap Tx FFE: open</b>: NRZ ≈ 375 mV / 0.88 UI.'
   eye_li3: 250 mm IL @ Nyquist (26.5 GHz) ≈ −7.3 dB. This is a projection, not measured.
   eye_more: 'More data: eye heights and simulation settings'
@@ -140,7 +140,7 @@ zh-tw:
   tab_rl: '>回波損耗與 TDR<'
   tab_dk: '>Dk 穩定性<'
   tab_eye: '>眼圖<'
-  tab_eye_k: '>53 GBd 張開<'
+  tab_eye_k: '>模擬 · 53 GBd 張開<'
   fx_label: '>測試載具<'
   fx_h: '>測試治具板<'
   fx_lede: 由兩部分組成、貼近實際鏈路的板子：CPC 112G MB 端與 CPC 112G plug 端。
@@ -179,7 +179,7 @@ zh-tw:
   th_coupon: <th scope="col">Coupon</th>
   th_length: <th scope="col">長度</th>
   th_check: <th scope="col">檔案檢查</th>
-  il_lede: 兩種長度皆已 de-embedding；線路損耗由 76 − 38 mm 長度差（eigen）求得。圖示範圍至 40 GHz。
+  il_lede: 每英寸線路插入損耗以 two-length (ΔL) eigenvalue method（L76 − L38）求得。圖示範圍至 40 GHz。下方 coupon SDD21 為實測，含治具與連接器。
   il_h: '>差動插入損耗<'
   il_aria: aria-label="開啟插入損耗原尺寸圖"
   il_alt: L38、L76a 與 L76b 的差動插入損耗 SDD21 對頻率圖，至 40 GHz。線路損耗在 26.5 GHz 為 0.74 dB/inch，在 40 GHz 為 0.97 dB/inch。
@@ -190,7 +190,7 @@ zh-tw:
   il_li1: Coupon L38（38 mm）、L76a 與 L76b（76 mm）。
   il_li2: L76a 與 L76b 在整個頻段內曲線高度一致。
   il_li3: 以 R&amp;S ZNA67 量測。
-  il_more: 更多數據：各 coupon 實測 SDD21
+  il_more: 更多數據：各 coupon 實測 SDD21（含治具與連接器）
   rl_label: 實測 · SDD11 / SDD22 · TDR
   il_label: 實測 · SDD21
   rl_h: '>回波損耗與差動阻抗<'
@@ -223,16 +223,16 @@ zh-tw:
   dk_hl: ~3 GHz 以下的上升主要來自銅的集膚效應電感；修正後 Dk 維持平坦。
   eye_label: 以實測 S 參數模擬
   eye_h: '>53 GBd 眼圖<'
-  eye_lede: 76 mm 依實測 S 參數；250 mm 為僅含線路的<strong>推估</strong>，並非實測。
-  eye_tag_m: 實測 · 76 mm<
+  eye_lede: 眼圖為依實測 76 mm S 參數模擬，含治具與連接器；250 mm 為僅含線路的<strong>推估</strong>，並非實測。
+  eye_tag_m: 模擬 · 76 mm 實測通道<
   eye_aria1: aria-label="開啟 76 mm 眼圖原尺寸圖"
   eye_alt1: 依 76 mm 實測 S 參數模擬的眼圖，無等化：NRZ 53 Gb/s、PAM3 約 84 Gb/s 與 PAM4 106 Gb/s，皆張開。
-  eye_cap1: 76 mm 實測，含連接器與治具。SDD21 @ 26.5 GHz：−2.8 dB。無 EQ。
+  eye_cap1: 實測 76 mm 通道，含治具與連接器。SDD21 @ 26.5 GHz：−2.8 dB。眼圖為依實測 76 mm S 參數模擬，無 EQ。
   eye_tag_p: 推估 · 250 mm 僅含線路<
   eye_aria2: aria-label="開啟 250 mm 推估眼圖原尺寸圖"
   eye_alt2: 250 mm 僅含線路的推估眼圖，使用 3-tap 發送端 FFE：NRZ、PAM3 與 PAM4 眼圖皆張開。
-  eye_cap2: 推估值，非實測：250 mm 僅含線路，採 de-embedding 後的損耗模型。SDD21 @ 26.5 GHz：−7.3 dB。3-tap Tx FFE [−0.04, 0.79, −0.17]。
-  eye_li1: <b>76 mm 實測、無 EQ：眼圖全部張開</b>：NRZ 53 Gb/s EH ≈ 698 mV / EW 0.91 UI。
+  eye_cap2: 推估值，非實測：250 mm 僅含線體，採 two-length (ΔL) loss model。SDD21 @ 26.5 GHz：−7.3 dB。不含連接器與治具。3-tap Tx FFE [−0.04, 0.79, −0.17]。
+  eye_li1: <b>依實測 76 mm S 參數模擬、無 EQ：眼圖全部張開</b>：NRZ 53 Gb/s EH ≈ 698 mV / EW 0.91 UI。
   eye_li2: <b>250 mm 推估、3-tap Tx FFE：張開</b>：NRZ ≈ 375 mV / 0.88 UI。
   eye_li3: 250 mm IL @ Nyquist（26.5 GHz）≈ −7.3 dB。此為推估值，非實測。
   eye_more: 更多數據：眼高與模擬設定

@@ -17,3 +17,5 @@
  #products .nav-tabs>li>a{padding:8px 14px;font-size:13px}
  #products .pd-summary{padding:22px 18px;border-radius:14px}
 }
+
+#products .pd-summary .pd-sum-fn{margin:8px 0 0;font-size:12.8px;line-height:1.45;color:#7A858B;max-width:736px}

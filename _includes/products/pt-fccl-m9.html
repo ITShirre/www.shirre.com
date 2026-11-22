@@ -9,7 +9,8 @@
       <nav class="m9-crumb" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/">Home</a> / <a href="{{ site.baseurl }}/#products">Solution &amp; Platform</a> / PT-FCCL for M9/M10-Class</nav>
       <p class="m9-eyebrow">PheroTetra<sup>®</sup> PT150 · benchmarked against M9 / M10-class CCL</p>
       <h1 id="m9-title">PT-FCCL for M9/M10-Class: <span class="m9-accent">PT150 stripline, M9-class loss in a 0.42 mm flexible build.</span></h1>
-      <p class="m9-hero-lead">A 3-layer stripline on 150 µm H-type PheroTetra<sup>®</sup> mPTFE FCCL, VNA-measured and de-embedded by length subtraction: insertion loss on par with M9-class rigid CCL, about 20% lower than M8 class, with a low, flat effective Dk.</p>
+      <p class="m9-hero-lead">A 3-layer stripline on 150 µm H-type PheroTetra<sup>®</sup> mPTFE FCCL, VNA-measured, with line insertion loss extracted by the two-length (ΔL) method: comparable to published M9-class laminate loss data at 26.5 GHz<sup>1</sup>, with a low effective Dk.</p>
+      <p class="m9-fn"><sup>1</sup> Reference values from public vendor data; different test vehicle and extraction method; indicative only.</p>
       <div class="m9-actions"><a class="m9-btn m9-btn-primary" href="mailto:Charles@shirre.com?subject=PT150%20%2F%20PT-FCCL%20for%20M9%2FM10-Class%20%E2%80%94%20sample%20%2F%20data%20request">Request samples &amp; data</a><a class="m9-btn m9-btn-ghost" href="#m9-loss">See measured loss</a></div>
       <ul class="m9-chips" aria-label="Key measured results">
         <li><b>−0.56 dB/inch</b>@ 26.5 GHz (SDD21)</li>
@@ -62,7 +63,7 @@
   <section class="m9-panel m9-alt" id="m9-setup" role="tabpanel" aria-labelledby="m9-tab-setup" tabindex="-1">
     <div class="m9-wrap">
       <p class="m9-label">Method</p>
-      <h2>Measurement setup and de-embedding</h2>
+      <h2>Measurement setup and two-length (ΔL) extraction</h2>
       <p class="m9-lede">4-port PNA measurement of 6 stripline samples: three lengths, two samples each.</p>
       <div class="m9-split m9-setup-split">
         <figure class="m9-photo">
@@ -70,9 +71,9 @@
                alt="Measurement bench: a 4-port vector network analyzer connected by cables to a stripline test board" />
           <figcaption>Test bench: 4-port VNA and stripline test board.</figcaption>
         </figure>
-        <div class="m9-card"><h3>Key facts</h3><ul class="m9-checks"><li><b>Keysight N5225B PNA</b>, 4-port, 50 MHz – 50 GHz (.s4p).</li><li><b>6 samples:</b> L80, L180 and L330 mm, two of each.</li><li><b>Length subtraction</b> removes the L80 fixture: <code class="m9-formula">(L330 − L80) / 250 mm</code>.</li><li>Key frequency <b>26.5 GHz</b>; SDD21, SDD11 / SDD22 reported.</li></ul></div>
+        <div class="m9-card"><h3>Key facts</h3><ul class="m9-checks"><li><b>Keysight N5225B PNA</b>, 4-port, 50 MHz – 50 GHz (.s4p).</li><li><b>6 samples:</b> L80, L180 and L330 mm, two of each.</li><li><b>Two-length (ΔL) method</b>: line loss = <code class="m9-formula">(L330 − L80) / 250 mm</code>.</li><li>Key frequency <b>26.5 GHz</b>; SDD21, SDD11 / SDD22 reported.</li></ul></div>
       </div>
-      <details class="m9-more"><summary>More data: full setup and de-embedding table</summary><div><div class="m9-table-wrap">
+      <details class="m9-more"><summary>More data: full setup and two-length (ΔL) extraction table</summary><div><div class="m9-table-wrap">
           <table class="m9-table">
             <thead><tr><th scope="col">Item</th><th scope="col">Setting</th></tr></thead>
             <tbody>
@@ -81,9 +82,8 @@
               <tr class="m9-g-sample"><th scope="row">Sample L80 mm (×2)</th><td>Fixture / calibration board only</td></tr>
               <tr class="m9-g-sample"><th scope="row">Sample L180 mm (×2)</th><td>DUT 100 mm + fixture</td></tr>
               <tr class="m9-g-sample"><th scope="row">Sample L330 mm (×2)</th><td>DUT 250 mm + fixture</td></tr>
-              <tr class="m9-g-method"><th scope="row">De-embedding</th><td>Length subtraction removes the L80 fixture:<br />
-                DUT loss = <code>(L330 − L80) / 250 mm</code>,<br />
-                cross-checked with <code>(L180 − L80) / 100 mm</code> and <code>(L330 − L180) / 150 mm</code></td></tr>
+              <tr class="m9-g-method"><th scope="row">Line-loss extraction</th><td>Two-length (ΔL) method: line loss = <code>(L330 − L80) / 250 mm</code>,<br />
+                cross-checked with <code>(L180 − L80) / 100 mm</code> and <code>(L330 − L180) / 150 mm</code>. Connectors and fixtures cancel out. This is not 2x-Thru or TRL de-embedding.</td></tr>
               <tr class="m9-g-method"><th scope="row">Reported parameters</th><td>SDD21 insertion loss; SDD11 / SDD22 return loss</td></tr>
               <tr class="m9-g-method"><th scope="row">Key frequency</th><td><strong>26.5 GHz</strong></td></tr>
             </tbody>
@@ -93,9 +93,9 @@
   </section>
   <section class="m9-panel" id="m9-loss" role="tabpanel" aria-labelledby="m9-tab-loss" tabindex="-1">
     <div class="m9-wrap">
-      <p class="m9-label">De-embedded · line only</p>
+      <p class="m9-label">Line loss per length · two-length (ΔL) method</p>
       <h2>Transmission-line loss per inch</h2>
-      <p class="m9-lede">Differential SDD21 with the 80 mm fixture removed by length subtraction, averaged over the _1 / _2 samples. This is the loss of the stripline itself.</p>
+      <p class="m9-lede">Differential SDD21 line insertion loss per inch, extracted by the two-length (ΔL) method and averaged over the _1 / _2 samples. This is the loss of the stripline itself; connectors and fixtures cancel out.</p>
       <div class="m9-split">
         <figure class="m9-chart">
           <a href="{{ site.baseurl }}/static/assets/img/products/m9/pt150_loss_per_inch-tabs-20261101.png" aria-label="Open loss per inch chart full size"><img src="{{ site.baseurl }}/static/assets/img/products/m9/pt150_loss_per_inch-tabs-20261101.png" width="1600" height="857" loading="lazy"
@@ -111,11 +111,12 @@
             <li><span>@ 20 GHz</span><span>−0.46 dB/inch</span></li>
             <li><span>@ 40 GHz</span><span>−0.74 dB/inch</span></li>
           </ul>
-          <span class="m9-pill">On par with M9 class · ~20% below M8 class</span>
+          <span class="m9-pill">Comparable to published M9-class laminate loss data<sup>1</sup></span>
+          <p class="m9-fn" style="margin-top:10px"><sup>1</sup> Reference values from public vendor data; different test vehicle and extraction method; indicative only.</p>
         </div>
       </div>
       <details class="m9-more"><summary>More data: cross-checks and the 6 raw SDD21 measurements</summary><div><p class="m9-hl" style="margin-top:4px"><strong>Cross-check @ 26.5 GHz:</strong> 100 mm DUT 0.561, 150 mm DUT 0.551 dB/inch.</p>
-<p class="m9-note">Fixture removed: (L330 − L80) / 250 mm, average of 2 + 2 measurements. Cross-checks: (L180 − L80) / 100 mm and (L330 − L180) / 150 mm.</p><h3 style="margin-top:18px">Insertion loss: 6 measurements</h3><p class="m9-hl" style="margin-top:4px">Differential insertion loss of all six samples. Closer to 0 dB means lower loss. L180 and L330 include the 80 mm fixture board; the de-embedded loss per inch follows below.</p><div class="m9-split"><figure class="m9-chart">
+<p class="m9-note">Fixture removed: (L330 − L80) / 250 mm, average of 2 + 2 measurements. Cross-checks: (L180 − L80) / 100 mm and (L330 − L180) / 150 mm.</p><h3 style="margin-top:18px">Insertion loss: 6 measurements</h3><p class="m9-hl" style="margin-top:4px">Differential insertion loss of all six samples. Closer to 0 dB means lower loss. L180 and L330 include the 80 mm fixture board; the line loss per inch extracted by the two-length (ΔL) method follows below.</p><div class="m9-split"><figure class="m9-chart">
           <a href="{{ site.baseurl }}/static/assets/img/products/m9/pt150_sdd21_insertion_loss-tabs-20261101.png" aria-label="Open insertion loss chart full size"><img src="{{ site.baseurl }}/static/assets/img/products/m9/pt150_sdd21_insertion_loss-tabs-20261101.png" width="1600" height="857" loading="lazy"
                alt="Differential insertion loss SDD21 versus frequency, 0 to 50 GHz, for six measurements. At 26.5 GHz: L80 fixture about −2.06 dB, L180 about −4.27 dB, L330 about −7.53 dB." /></a>
           <figcaption>PT150 3-layer stripline, 0.42 mm total | Keysight N5225B 4-port PNA, 50 MHz – 50 GHz.</figcaption>
@@ -156,7 +157,7 @@
     <div class="m9-wrap">
       <p class="m9-label">Measured · phase / group delay</p>
       <h2>Signal speed: low effective Dk, flat delay across frequency</h2>
-      <p class="m9-lede">Group delay from the unwrapped SDD21 phase of the de-embedded line, (L330 − L80) / 9.843 in, averaged over the _1 / _2 samples with 21-point smoothing.</p>
+      <p class="m9-lede">Group delay from the unwrapped SDD21 phase of the line extracted by the two-length (ΔL) method, (L330 − L80) / 9.843 in, averaged over the _1 / _2 samples with 21-point smoothing.</p>
       <div class="m9-split">
         <figure class="m9-chart">
           <a href="{{ site.baseurl }}/static/assets/img/products/m9/pt150_signal_speed_dk-tabs-20261101.png" aria-label="Open signal speed chart full size"><img src="{{ site.baseurl }}/static/assets/img/products/m9/pt150_signal_speed_dk-tabs-20261101.png" width="1600" height="857" loading="lazy"
@@ -177,7 +178,7 @@
       <details class="m9-more"><summary>More data: M8-class reference and how it is measured</summary><div><p class="m9-hl">For reference: Dk 3.08 for M8 class (public vendor datasheet, 14 GHz). A line Dk<sub>eff</sub> and a laminate Dk are not strictly like-for-like.</p><div class="m9-howto">
         <h3>How it is measured</h3>
         <ul>
-          <li><strong>Group delay:</strong> slope of the unwrapped SDD21 phase of the de-embedded differential line.</li>
+          <li><strong>Group delay:</strong> slope of the unwrapped SDD21 phase of the differential line extracted by the two-length (ΔL) method.</li>
           <li><strong>Length subtraction:</strong> delay(L330) − delay(L80) ÷ 250 mm (9.843 in); cross-checked with the 100 mm and 150 mm differences.</li>
           <li><strong>Speed and Dk:</strong> free space = 84.7 ps/inch, so v = 84.7 / 130 ≈ 0.65 c and Dk<sub>eff</sub> = (130 / 84.7)² ≈ 2.36.</li>
         </ul>

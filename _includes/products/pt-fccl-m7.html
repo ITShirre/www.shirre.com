@@ -57,14 +57,14 @@
         <figure class="m7-photo">
           <a class="m7-photo-link" href="{{ site.baseurl }}/static/assets/img/products/m7/m7_assemblies_full_length-20261106.png" target="_blank" rel="noopener" aria-label="Open full-resolution assembly photo">
             <img src="{{ site.baseurl }}/static/assets/img/products/m7/m7_assemblies_full_length-20261106.png" width="1460" height="316" loading="lazy"
-                 alt="Full-length PT-Flex Type-C assemblies of three lengths next to a metal ruler; USB4 Gen3-class Type-C males visible on both ends of each cable" />
+                 alt="Full-length PT-Flex assemblies of three lengths next to a metal ruler; USB4 Gen3-class test connectors visible on both ends of each cable" />
           </a>
-          <figcaption>PT-Flex assemblies with Type-C males both ends; ruler for scale. USB4 Gen3-class fixtures; TBT5 target band is 12.8 GHz. Tap or click the photo to open full resolution.</figcaption>
+          <figcaption>PT-Flex assemblies with test connectors both ends; ruler for scale. USB4 Gen3-class fixtures; TBT5 target band is 12.8 GHz. Tap or click the photo to open full resolution.</figcaption>
         </figure>
         <div class="m7-card">
           <{{ m7_h3 }} class="m7-h3">Key facts</{{ m7_h3 }}>
           <ul class="m7-checks">
-            <li><b>Lengths:</b> 200 mm and 300 mm assemblies (same Type-C males both ends).</li>
+            <li><b>Lengths:</b> 200 mm and 300 mm assemblies (same test connectors both ends).</li>
             <li><b>Goal:</b> Isolate PT-Flex line-body loss α via ΔIL / ΔL.</li>
             <li><b>α @ 12.8 GHz:</b> 0.226 dB/cm (line body).</li>
             <li><b>α @ 15 GHz:</b> 0.265 dB/cm (line body).</li>
@@ -73,12 +73,12 @@
       </div>
       <details class="m7-more"><summary>More data: method table</summary><div>
         <div class="m7-table-wrap"><table class="m7-table"><thead><tr><th scope="col">Item</th><th scope="col">Setting</th></tr></thead><tbody>
-          <tr><th scope="row">Lengths</th><td>200 mm and 300 mm assemblies (same Type-C males both ends)</td></tr>
+          <tr><th scope="row">Lengths</th><td>200 mm and 300 mm assemblies (same test connectors both ends)</td></tr>
           <tr><th scope="row">Goal of two lengths</th><td>Isolate PT-Flex transmission-line loss α via ΔIL / ΔL</td></tr>
           <tr class="m7-g-sample"><th scope="row">α @ 12.8 GHz</th><td class="m7-num">0.226 dB/cm (line body)</td></tr>
           <tr class="m7-g-sample"><th scope="row">α @ 15 GHz</th><td class="m7-num">0.265 dB/cm (line body)</td></tr>
           <tr class="m7-g-method"><th scope="row">Method</th><td>IL(L) = fixed_launch + α·L; the fixed launch cancels in the difference</td></tr>
-          <tr class="m7-g-method"><th scope="row">Fixture note</th><td>USB4 Gen3-class Type-C males; TBT5 target band is 12.8 GHz</td></tr>
+          <tr class="m7-g-method"><th scope="row">Fixture note</th><td>USB4 Gen3-class test connectors; TBT5 target band is 12.8 GHz</td></tr>
         </tbody></table></div>
         <p class="m7-note-callout"><strong>Validity:</strong> Linear model from measured 200/300 mm ΔL; 2.5–15 GHz only. Figures shown at 12.8 GHz and 15 GHz; no extrapolated frequencies.</p>
       </div></details>
@@ -141,30 +141,30 @@
       <p class="m7-lede">Notebook lengths: flex-only loss (fixture removed by ΔL). Headline band 1.8–3.2 dB at 12.8 GHz for 80–140 mm.</p>
       <div class="m7-split">
         <figure class="m7-chart">
-          <a href="{{ site.baseurl }}/static/assets/img/products/m7/m7_loss_budget-20261107.png" aria-label="Open M7 loss-budget chart full size"><img src="{{ site.baseurl }}/static/assets/img/products/m7/m7_loss_budget-20261107.png" width="2068" height="1042" loading="lazy"
-               alt="Flex-only predicted line-body insertion loss versus length at 12.8 GHz and 15 GHz, highlighting −1.81 dB at 80 mm and −3.17 dB at 140 mm at 12.8 GHz" /></a>
+          <a href="{{ site.baseurl }}/static/assets/img/products/m7/m7_loss_budget-20261121b.png" aria-label="Open M7 loss-budget chart full size"><img src="{{ site.baseurl }}/static/assets/img/products/m7/m7_loss_budget-20261121b.png" width="2068" height="1042" loading="lazy"
+               alt="Flex-only predicted line-body insertion loss versus length at 12.8 GHz and 15 GHz, highlighting −1.81 dB at 80 mm and −3.16 dB at 140 mm at 12.8 GHz" /></a>
           <figcaption>Flex-only ILfit vs length at 12.8 GHz and 15 GHz. Linear model from measured 200/300 mm ΔL; 2.5–15 GHz only.</figcaption>
         </figure>
         <div class="m7-card">
           <p class="m7-big">−1.81 dB</p>
           <p class="m7-big-sub">80 mm PT-Flex line @ 12.8 GHz</p>
           <p class="m7-eq">−2.12 dB @ 15 GHz</p>
-          <p class="m7-big" style="margin-top:18px;font-size:clamp(28px,3.2vw,36px)">−3.17 dB</p>
+          <p class="m7-big" style="margin-top:18px;font-size:clamp(28px,3.2vw,36px)">−3.16 dB</p>
           <p class="m7-big-sub">140 mm PT-Flex line @ 12.8 GHz</p>
           <p class="m7-eq">−3.71 dB @ 15 GHz</p>
           <ul class="m7-checks">
-            <li><b>C2C jumper:</b> an 8 cm run uses under 2 dB of the channel at 12.8 GHz.</li>
-            <li><b>I/O jumper:</b> a 14 cm run stays near 3.2 dB at 12.8 GHz.</li>
+            <li>Line body only, predicted from measured per-unit-length loss; connectors not included. An 8 cm PT-Flex line is 1.81 dB at 12.8 GHz (α × L).</li>
+            <li>Line body only, predicted from measured per-unit-length loss; connectors not included. A 14 cm PT-Flex line is 3.16 dB at 12.8 GHz (α × L).</li>
             <li><b>Linear budget:</b> line-body IL = 0.226 dB/cm × L at 12.8 GHz.</li>
           </ul>
         </div>
       </div>
-      <p class="m7-note-callout"><strong>How it is computed:</strong> Flex-only IL = α × L, with α from the 200 / 300 mm ΔL slope — 0.226 dB/cm @ 12.8 GHz, 0.265 dB/cm @ 15 GHz. USB4-class Type-C test males cancel in ΔL and are not part of this reach. Flex line body only; board launch and connectors add to this. <strong>Linear model from measured 200/300 mm ΔL; 2.5–15 GHz only. Values shown at 12.8 GHz and 15 GHz only — no extrapolated frequencies.</strong></p>
+      <p class="m7-note-callout"><strong>How it is computed:</strong> Flex-only IL = α × L, with α from the 200 / 300 mm ΔL slope — 0.226 dB/cm @ 12.8 GHz, 0.265 dB/cm @ 15 GHz. USB4-class test connectors cancel in ΔL and are not part of this reach. Flex line body only; board launch and connectors add to this. <strong>Linear model from measured 200/300 mm ΔL; 2.5–15 GHz only. Values shown at 12.8 GHz and 15 GHz only — no extrapolated frequencies.</strong></p>
       <details class="m7-more"><summary>More data: reach table</summary><div>
         <ul class="m7-kv">
           <li><span>80 mm · 12.8 GHz</span><span>−1.81 dB</span></li>
           <li><span>80 mm · 15 GHz</span><span>−2.12 dB</span></li>
-          <li><span>140 mm · 12.8 GHz</span><span>−3.17 dB</span></li>
+          <li><span>140 mm · 12.8 GHz</span><span>−3.16 dB</span></li>
           <li><span>140 mm · 15 GHz</span><span>−3.71 dB</span></li>
           <li><span>α @ 12.8 GHz</span><span>0.226 dB/cm</span></li>
           <li><span>α @ 15 GHz</span><span>0.265 dB/cm</span></li>
