@@ -18,11 +18,49 @@
         </div>
     </div>
     <div class="home-process">
+        {% comment %}
+          The GIF must not have an img src in the initial HTML: Chromium
+          fetches that fallback even when the MP4 plays. The URL is kept on
+          data-gif and is requested only if video/mp4 cannot play or the
+          video errors. This include is under the compress layout, so the
+          script must not use // line comments.
+        {% endcomment %}
         <video class="home-process-media" autoplay muted loop playsinline preload="auto"
-               poster="{{ "/static/assets/img/home/journey_poster_v3.png" | prepend: site.baseurl }}"
+               poster="{{ "/static/assets/img/home/journey_poster_v4.png" | prepend: site.baseurl }}"
+               data-gif="{{ "/static/assets/img/home/shirre_journey_v4.gif" | prepend: site.baseurl }}"
                aria-label="From material to module: Shirre&#39;s full-stack mPTFE technology &amp; service, from R&amp;D through PheroTetra® FCCL, interconnect integration and in-house measurement to delivery.">
-            <source src="{{ "/static/assets/img/home/shirre_journey_v3.mp4" | prepend: site.baseurl }}" type="video/mp4">
-            <img class="home-process-media" src="{{ "/static/assets/img/home/shirre_journey_v3.gif" | prepend: site.baseurl }}" alt="From material to module: Shirre&#39;s full-stack mPTFE technology &amp; service, from R&amp;D through PheroTetra® FCCL, interconnect integration and in-house measurement to delivery.">
+            <source src="{{ "/static/assets/img/home/shirre_journey_v4.mp4" | prepend: site.baseurl }}" type="video/mp4">
         </video>
+        <script>
+        (function () {
+          var box = document.currentScript && document.currentScript.parentNode;
+          var v = box && box.querySelector('video.home-process-media');
+          if (!v) { return; }
+          var gif = v.getAttribute('data-gif') || '';
+          var alt = v.getAttribute('aria-label') || '';
+          function showGif() {
+            if (!gif || v.getAttribute('data-fallback') === '1') { return; }
+            v.setAttribute('data-fallback', '1');
+            var img = document.createElement('img');
+            img.className = 'home-process-media';
+            img.src = gif;
+            img.alt = alt;
+            if (v.parentNode) { v.parentNode.replaceChild(img, v); }
+          }
+          var canPlay = (typeof v.canPlayType === 'function') ? v.canPlayType('video/mp4') : '';
+          if (!canPlay) {
+            showGif();
+            return;
+          }
+          v.addEventListener('error', showGif);
+          var srcEl = v.querySelector('source');
+          if (srcEl) { srcEl.addEventListener('error', showGif); }
+          if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            v.removeAttribute('autoplay');
+            v.preload = 'none';
+            if (typeof v.pause === 'function') { v.pause(); }
+          }
+        })();
+        </script>
     </div>
 </div>
