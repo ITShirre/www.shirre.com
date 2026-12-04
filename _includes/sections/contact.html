@@ -38,7 +38,7 @@
 @media (max-width:480px){.ct-v2 .ct-card{padding:22px 18px 18px}.ct-v2 .ct-h{font-size:21px}.ct-v2 .ct-btns{grid-template-columns:1fr}.ct-v2 .ct-frame{border-radius:12px}}
 @media (prefers-reduced-motion:reduce){.ct-v2 .ct-frame video{display:none}.ct-v2 .ct-btn{transition:none}}
 /* Contact icon 饅頭人 v4: 56px figures, margin -10px so the flex slot stays 36×36. */
-.ct-v2{--mt-s:56px}
+.ct-v2{--mt-s:64px}
 .ct-v2 .ct-ic.ct-ic--mt{
   width:var(--mt-s);height:var(--mt-s);flex:none;
   margin:calc((36px - var(--mt-s))/2);
@@ -46,9 +46,9 @@
   pointer-events:none;user-select:none;
 }
 .ct-v2 .ct-ic.ct-ic--mt img{display:block;width:100%;height:100%}
-@media (max-width:480px){.ct-v2{--mt-s:56px}}
+@media (max-width:480px){.ct-v2{--mt-s:64px}}
 /* Contact tin-can 饅頭人 v2: overlay on the banner, under the baked-in “please contact” lines. */
-.ct-v2 .ct-frame .ct-tin{position:absolute;z-index:2;left:3.5%;bottom:.5%;height:28%;aspect-ratio:648/188;pointer-events:none;user-select:none}
+.ct-v2 .ct-frame .ct-tin{position:absolute;z-index:2;left:3.5%;bottom:.5%;height:28%;aspect-ratio:648/216;pointer-events:none;user-select:none}
 .ct-v2 .ct-frame .ct-tin img{display:block;width:100%;height:100%;object-fit:contain;position:relative;z-index:0;
   filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px rgba(255,255,255,.85))}
 </style>
@@ -61,8 +61,8 @@
       </video>
       <div class="ct-tin" aria-hidden="true">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/tincan-v2-static.svg">
-          <img src="{{ site.baseurl }}/static/assets/img/contact/tincan-v2.svg" alt="" width="290" height="84" loading="lazy" decoding="async">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/tincan-v3-static.svg">
+          <img src="{{ site.baseurl }}/static/assets/img/contact/tincan-v3.svg" alt="" width="290" height="97" loading="lazy" decoding="async">
         </picture>
       </div>
       <div class="ct-tag" aria-hidden="true"><span>300G-Class Optical Module</span><i></i><b></b></div>
@@ -73,11 +73,11 @@
     <p class="ct-eyebrow">Get in touch</p>
     <h2 class="ct-h">Head office and Fab</h2>
     <ul class="ct-list">
-      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/address-v4-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/address-v4.svg" alt="" width="56" height="56" decoding="async" loading="lazy"></picture></span>
+      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/address-v5-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/address-v5.svg" alt="" width="64" height="64" decoding="async" loading="lazy"></picture></span>
         <div><span class="ct-lbl">Address</span>No 13-1, Hezhen N Rd,<br>Zhongli Dist, Taoyuan 320,<br>Taiwan</div></li>
-      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/phone-v4-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/phone-v4.svg" alt="" width="56" height="56" decoding="async" loading="lazy"></picture></span>
+      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/phone-v5-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/phone-v5.svg" alt="" width="64" height="64" decoding="async" loading="lazy"></picture></span>
         <div><span class="ct-lbl">Phone</span><a href="tel:+88634638980">+886 3.463.8980</a></div></li>
-      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/email-v4-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/email-v4.svg" alt="" width="56" height="56" decoding="async" loading="lazy"></picture></span>
+      <li><span class="ct-ic ct-ic--mt" aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/static/assets/img/contact/email-v5-static.svg"><img src="{{ site.baseurl }}/static/assets/img/contact/email-v5.svg" alt="" width="64" height="64" decoding="async" loading="lazy"></picture></span>
         <div><span class="ct-lbl">Email</span>Choose the inquiry type below to open an email to the right team.</div></li>
     </ul>
     <div class="ct-btns">
