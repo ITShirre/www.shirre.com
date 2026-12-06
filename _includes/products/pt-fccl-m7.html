@@ -26,9 +26,9 @@
       {% if include.ctx == "page" %}</div>{% endif %}
       <p class="m7-eyebrow">{{ m7t.eyebrow }}</p>
       {% comment %}Page hero copy is local so the home summary keeps the shared m7.yml strings.{% endcomment %}
-      <{{ m7_h1 }} class="m7-h1" id="m7-title">PT-FCCL for M7-Class: <span class="m7-accent">a ~0.33 mm 4-layer PT-Flex for TBT5.</span></{{ m7_h1 }}>
-      <p class="m7-hero-lead">PT50 / PT75 / PT50 4-layer flex with five TBT5 HS pairs on L3. Dual-length measured line-body α 0.226 dB/cm at 12.8 GHz and 0.265 dB/cm at 15 GHz. Power: 140W PD and up to 240W.</p>
-      <div class="m7-actions"><a class="m7-btn m7-btn-primary" href="mailto:Charles@shirre.com?subject=PT-FCCL%20for%20M7-Class%20%E2%80%94%20sample%20%2F%20data%20request">Request samples &amp; data</a><p class="m7-hero-tm">Thunderbolt™ and TBT-related trademarks are the property of Intel Corporation. Shirre references the specification only to describe design alignment with its transmission requirements and the technical criteria that may apply, and provides measured data for reference only. No certification or endorsement by Intel is implied.</p></div>
+      <{{ m7_h1 }} class="m7-h1" id="m7-title">PT-FCCL for M7-Class: <span class="m7-accent">a ~0.33 mm 4-layer PT-Flex for high-speed external I/O.</span></{{ m7_h1 }}>
+      <p class="m7-hero-lead">PT50 / PT75 / PT50 4-layer flex with five HS pairs on L3. Dual-length measured line-body α 0.226 dB/cm at 12.8 GHz and 0.265 dB/cm at 15 GHz. Power: 140W PD and up to 240W.</p>
+      <div class="m7-actions"><a class="m7-btn m7-btn-primary" href="mailto:Charles@shirre.com?subject=PT-FCCL%20for%20M7-Class%20%E2%80%94%20sample%20%2F%20data%20request">Request samples &amp; data</a></div>
       <ul class="m7-chips" aria-label="Key measured results">
         <li><b>{{ m7t.chip_il }}</b>{{ m7t.chip_il_k }}</li>
         <li><b>{{ m7t.chip_il15 }}</b>{{ m7t.chip_il15_k }}</li>
@@ -59,7 +59,7 @@
             <img src="{{ site.baseurl }}/static/assets/img/products/m7/m7_assemblies_full_length-20261106.png" width="1460" height="316" loading="lazy"
                  alt="Full-length PT-Flex assemblies of three lengths next to a metal ruler; USB4 Gen3-class test connectors visible on both ends of each cable" />
           </a>
-          <figcaption>PT-Flex assemblies with test connectors both ends; ruler for scale. USB4 Gen3-class fixtures; TBT5 target band is 12.8 GHz. Tap or click the photo to open full resolution.</figcaption>
+          <figcaption>PT-Flex assemblies with test connectors both ends; ruler for scale. USB4 Gen3-class fixtures; target band is 12.8 GHz. Tap or click the photo to open full resolution.</figcaption>
         </figure>
         <div class="m7-card">
           <{{ m7_h3 }} class="m7-h3">Key facts</{{ m7_h3 }}>
@@ -78,7 +78,7 @@
           <tr class="m7-g-sample"><th scope="row">α @ 12.8 GHz</th><td class="m7-num">0.226 dB/cm (line body)</td></tr>
           <tr class="m7-g-sample"><th scope="row">α @ 15 GHz</th><td class="m7-num">0.265 dB/cm (line body)</td></tr>
           <tr class="m7-g-method"><th scope="row">Method</th><td>IL(L) = fixed_launch + α·L; the fixed launch cancels in the difference</td></tr>
-          <tr class="m7-g-method"><th scope="row">Fixture note</th><td>USB4 Gen3-class test connectors; TBT5 target band is 12.8 GHz</td></tr>
+          <tr class="m7-g-method"><th scope="row">Fixture note</th><td>USB4 Gen3-class test connectors; target band is 12.8 GHz</td></tr>
         </tbody></table></div>
         <p class="m7-note-callout"><strong>Validity:</strong> Linear model from measured 200/300 mm ΔL; 2.5–15 GHz only. Figures shown at 12.8 GHz and 15 GHz; no extrapolated frequencies.</p>
       </div></details>
@@ -89,7 +89,7 @@
     <div class="m7-wrap">
       <p class="m7-label">Construction</p>
       <{{ m7_h2 }} class="m7-h2">Stack-up — four layers in ~0.33 mm</{{ m7_h2 }}>
-      <p class="m7-lede">Five TBT5 HS pairs on L3, between L2 and L4 ground. Power: 140W PD and up to 240W. Build: PT50 + PT75 + PT50.</p>
+      <p class="m7-lede">Five HS pairs on L3, between L2 and L4 ground. Power: 140W PD and up to 240W. Build: PT50 + PT75 + PT50.</p>
       <div class="m7-split">
         <figure class="m7-chart">
           <a href="{{ site.baseurl }}/static/assets/img/products/m7/m7_stackup_section-20261107.png" aria-label="Open M7 stack-up cross-section full size"><img src="{{ site.baseurl }}/static/assets/img/products/m7/m7_stackup_section-20261107.png" width="1131" height="564" loading="lazy"
@@ -103,7 +103,7 @@
             <li class="m7-di"><span class="m7-th">PT50</span><span>Dielectric film</span></li>
             <li class="m7-cu"><span class="m7-th">L2</span><span>Ground plane</span></li>
             <li class="m7-di"><span class="m7-th">PT75</span><span>Mid dielectric core</span></li>
-            <li class="m7-sig"><span class="m7-th">L3</span><span>HS pairs + side GND (TBT5 85 Ω design)</span></li>
+            <li class="m7-sig"><span class="m7-th">L3</span><span>HS pairs + side GND (85 Ω design)</span></li>
             <li class="m7-di"><span class="m7-th">PT50</span><span>Dielectric film</span></li>
             <li class="m7-cu"><span class="m7-th">L4</span><span>Ground plane (bottom)</span></li>
             <li class="m7-total"><span class="m7-th">~0.33 mm</span><span>Total · 4-layer · blind vias</span></li>
@@ -114,7 +114,7 @@
         <{{ m7_h3 }} class="m7-h3">Key facts</{{ m7_h3 }}>
         <ul class="m7-checks">
           <li><b>L1:</b> Power + Control (wide power and control traces).</li>
-          <li><b>L3:</b> Five TBT5 HS differential pairs + side GND copper. <b>85 Ω</b> is the TBT5 flex differential-pair design value, not a material impedance.</li>
+          <li><b>L3:</b> Five HS differential pairs + side GND copper. <b>85 Ω</b> is the flex differential-pair design value, not a material impedance.</li>
           <li><b>Power:</b> 140W PD and up to 240W.</li>
           <li>Side GND vias flank the L3 pairs; blind vias where space allows. Cross-section is illustrative, not to scale.</li>
         </ul>
@@ -125,7 +125,7 @@
           <tr><th scope="row">PT50</th><td>Dielectric</td><td>PT50 film</td></tr>
           <tr><th scope="row">L2 Cu</th><td>Ground plane</td><td>PT75, dual-sided</td></tr>
           <tr><th scope="row">PT75</th><td>Mid dielectric core</td><td>PT75 film</td></tr>
-          <tr class="m7-g-sample"><th scope="row">L3 Cu</th><td>TBT5 flex 85 Ω differential-pair design value + side GND copper</td><td>PT75, dual-sided</td></tr>
+          <tr class="m7-g-sample"><th scope="row">L3 Cu</th><td>Flex 85 Ω differential-pair design value + side GND copper</td><td>PT75, dual-sided</td></tr>
           <tr><th scope="row">PT50</th><td>Dielectric</td><td>PT50 film</td></tr>
           <tr><th scope="row">L4 Cu</th><td>Ground plane (bottom)</td><td>PT50, single-sided</td></tr>
           <tr class="m7-g-method"><th scope="row">Total</th><td>4-layer, blind vias</td><td>PT50 / PT75 / PT50 · ~0.33 mm</td></tr>
