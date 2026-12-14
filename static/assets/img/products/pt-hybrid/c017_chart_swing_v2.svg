@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680">
+<title>C-017 measured Swing (mV), Original (FR-4) vs New (L5–L6 PheroTetra® PT75), X13 to X20</title>
+<rect width="1000" height="680" rx="22" fill="#FFFFFF" stroke="#E4E8EB" stroke-width="2"/>
+<text x="36.0" y="58.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="34" font-weight="800" fill="#2F3D4A" text-anchor="start" >Swing (mV)</text>
+<text x="36" y="98" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="23" font-weight="600" fill="#7A858B">X13→X20: <tspan fill="#2F3D4A">Original −61.1%</tspan> · <tspan fill="#EC047C">New −37.4%</tspan></text>
+<line x1="670" y1="50" x2="710" y2="50" stroke="#7A858B" stroke-width="5"/><circle cx="690" cy="50" r="7" fill="#FFFFFF" stroke="#7A858B" stroke-width="4"/>
+<text x="720.0" y="58.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="600" fill="#2F3D4A" text-anchor="start" >Original (FR-4)</text>
+<line x1="670" y1="86" x2="710" y2="86" stroke="#EC047C" stroke-width="5"/><circle cx="690" cy="86" r="7" fill="#EC047C"/>
+<text x="720.0" y="94.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="600" fill="#EC047C" text-anchor="start" >New (L5–L6 PT75)</text>
+<line x1="110" y1="568.0" x2="850" y2="568.0" stroke="#2F3D4A" stroke-width="2.2"/>
+<text x="96.0" y="576.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="500" fill="#7A858B" text-anchor="end" >0</text>
+<line x1="110" y1="463.5" x2="850" y2="463.5" stroke="#E4E8EB" stroke-width="1.5"/>
+<text x="96.0" y="471.5" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="500" fill="#7A858B" text-anchor="end" >100</text>
+<line x1="110" y1="359.0" x2="850" y2="359.0" stroke="#E4E8EB" stroke-width="1.5"/>
+<text x="96.0" y="367.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="500" fill="#7A858B" text-anchor="end" >200</text>
+<line x1="110" y1="254.5" x2="850" y2="254.5" stroke="#E4E8EB" stroke-width="1.5"/>
+<text x="96.0" y="262.5" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="500" fill="#7A858B" text-anchor="end" >300</text>
+<line x1="110" y1="150.0" x2="850" y2="150.0" stroke="#E4E8EB" stroke-width="1.5"/>
+<text x="96.0" y="158.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="500" fill="#7A858B" text-anchor="end" >400</text>
+<line x1="110" y1="568" x2="110" y2="140" stroke="#2F3D4A" stroke-width="2.2"/>
+<text x="170.0" y="606.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="24" font-weight="700" fill="#2F3D4A" text-anchor="middle" >X13</text>
+<text x="376.7" y="606.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="24" font-weight="700" fill="#2F3D4A" text-anchor="middle" >X18</text>
+<text x="583.3" y="606.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="24" font-weight="700" fill="#2F3D4A" text-anchor="middle" >X19</text>
+<text x="790.0" y="606.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="24" font-weight="700" fill="#2F3D4A" text-anchor="middle" >X20</text>
+<path d="M170.0 207.5 L376.7 291.7 L583.3 342.1 L790.0 427.7" fill="none" stroke="#7A858B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.0 233.4 L376.7 345.6 L583.3 339.1 L790.0 358.6" fill="none" stroke="#EC047C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170.0" cy="207.5" r="8" fill="#FFFFFF" stroke="#7A858B" stroke-width="4"/>
+<circle cx="170.0" cy="233.4" r="8" fill="#EC047C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="170.0" y="187.5" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="700" fill="#2F3D4A" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">345</text>
+<text x="170.0" y="273.4" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="800" fill="#EC047C" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">320.2</text>
+<circle cx="376.7" cy="291.7" r="8" fill="#FFFFFF" stroke="#7A858B" stroke-width="4"/>
+<circle cx="376.7" cy="345.6" r="8" fill="#EC047C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="376.7" y="271.7" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="700" fill="#2F3D4A" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">264.4</text>
+<text x="376.7" y="385.6" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="800" fill="#EC047C" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">212.8</text>
+<circle cx="583.3" cy="342.1" r="8" fill="#FFFFFF" stroke="#7A858B" stroke-width="4"/>
+<circle cx="583.3" cy="339.1" r="8" fill="#EC047C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="583.3" y="382.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="700" fill="#2F3D4A" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">216.2</text>
+<text x="583.3" y="319.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="800" fill="#EC047C" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">219</text>
+<circle cx="790.0" cy="427.7" r="10" fill="#FF0000" stroke="#FF0000" stroke-width="4"/>
+<circle cx="790.0" cy="358.6" r="8" fill="#EC047C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="790.0" y="467.7" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="800" fill="#FF0000" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">134.3</text>
+<text x="790.0" y="338.6" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="25" font-weight="800" fill="#EC047C" text-anchor="middle" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" paint-order="stroke">200.4</text>
+<rect x="708.0" y="479.7" width="48" height="28" rx="5" fill="#FF0000"/>
+<text x="732.0" y="500.7" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle" >NG</text>
+<path d="M828.0 358.6 H836.0 V427.7 H828.0" fill="none" stroke="#2F3D4A" stroke-width="2.2"/>
+<text x="846.0" y="389.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="19" font-weight="600" fill="#2F3D4A" text-anchor="start" >X20 New vs</text>
+<text x="846.0" y="413.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="19" font-weight="600" fill="#2F3D4A" text-anchor="start" >Original</text>
+<text x="846.0" y="439.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="800" fill="#EC047C" text-anchor="start" >+66.1 mV</text>
+<text x="846.0" y="463.1" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="21" font-weight="800" fill="#EC047C" text-anchor="start" >(+49%)</text>
+<text x="36.0" y="658.0" font-family="Inter, 'Noto Sans CJK TC', sans-serif" font-size="18" font-weight="500" fill="#7A858B" text-anchor="start" >Measured in a customer system · Original X20: NG screenshot cursor values, No EQ.</text>
+</svg>

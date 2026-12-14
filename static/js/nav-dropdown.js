@@ -91,7 +91,7 @@
     if (!el) return;
     window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - navOffset());
   }
-  var PRODUCT_TABS = { pherotetra: 1, 'pt-fccl-m9': 1, 'pt-fccl-m8': 1, 'pt-fccl-m7': 1 };
+  var PRODUCT_TABS = { pherotetra: 1, 'pt-fccl-m9': 1, 'pt-fccl-m8': 1, 'pt-fccl-m7': 1, 'pt-hybrid': 1 };
 
   function activateProduct(hash) {
     var id = (hash || '').replace(/^#/, '');

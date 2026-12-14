@@ -24,6 +24,10 @@
   <h2 class="pd-sum-h">PT-FCCL for M7-Class: <span>{{ t.h_accent }}</span></h2>
   <p class="pd-sum-lead">{{ t.hero_lead }}</p>
   <ul class="pd-sum-chips"><li><b>{{ t.chip_il }}</b> {{ t.chip_il_k }}</li><li><b>{{ t.chip_il15 }}</b> {{ t.chip_il15_k }}</li><li><b>{{ t.chip_z }}</b> {{ t.chip_z_k }}</li><li><b>{{ t.chip_th }}</b> {{ t.chip_th_k }}</li></ul>
+{% when "pt-hybrid" %}{% assign t = site.data.i18n.pthybrid.en %}
+  <p class="pd-sum-eyebrow">{{ t.eyebrow }}</p>
+  <h2 class="pd-sum-h">PT-Hybrid: <span>{{ t.h_accent }}</span></h2>
+  <p class="pd-sum-lead">{{ t.hero_lead }}</p>
 {% endcase %}
   <p class="pd-sum-more"><a class="pd-sum-btn" href="{{ include.url | prepend: site.baseurl }}">{{ c.view_full }}</a></p>
 </div>

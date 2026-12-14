@@ -1,0 +1,6 @@
+# PT-Hybrid page strings. English copy from the C-017 PT-Hybrid data page v2 (reviewed by 工程技術茶).
+en:
+  eyebrow: "PheroTetra<sup>®</sup> PT-Hybrid · measured case"
+  h_accent: "Change one layer, fix the whole channel."
+  hero_lead: "PheroTetra<sup>®</sup> PT75 replaces only the bottom-layer dielectric — same layout, same trace width and spacing, same FR-4 process."
+  measured: "Measured in a customer system · 3.6 Gbps · FFC 11 cm · incl. COF/FFC · 300 mm total trace length"

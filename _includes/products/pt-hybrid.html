@@ -1,0 +1,69 @@
+{% comment %}
+  PT-Hybrid page (Solution & Platform). Shell mirrors PT-FCCL for M7-Class (hero, breadcrumb, CTA); body = three images chosen by Charles (v2 versions):
+  1) C-017 poster, 2) eye-width chart, 3) swing chart. Home tab uses summary.html + page_url (strings in _data/i18n/pthybrid.yml).
+  Data rules: NG marker only on Original X20; no verdict wording for New; No EQ; no eye-height label.
+{% endcomment %}
+{% assign pt = site.data.i18n.pthybrid.en %}{% assign pth_c = site.data.i18n.common.en %}
+{% assign pth_home = site.baseurl | append: "/" %}
+{% assign pth_section = site.baseurl | append: "/#products" %}
+{% assign pth_pt = site.baseurl | append: "/products/pherotetra-mptfe-fccl/" %}
+<div class="pth-page" id="pt-hybrid-page">
+
+  <section class="pth-hero" aria-labelledby="pth-title">
+    <div class="pth-wrap">
+      <div class="pd-topbar">
+      <nav class="pth-crumb" aria-label="{{ pth_c.breadcrumb_aria }}"><a href="{{ pth_home }}">{{ pth_c.home }}</a> / <a href="{{ pth_section }}">{{ pth_c.section }}</a> / PT-Hybrid</nav>
+      </div>
+      <p class="pth-eyebrow">{{ pt.eyebrow }}</p>
+      <h1 class="pth-h1" id="pth-title">PT-Hybrid: <span class="pth-accent">{{ pt.h_accent }}</span></h1>
+      <p class="pth-hero-lead">{{ pt.hero_lead }}</p>
+      <p class="pth-measured">{{ pt.measured }}</p>
+    </div>
+  </section>
+
+  <section class="pth-section" id="pth-poster" aria-label="C-017 PT-Hybrid poster">
+    <div class="pth-wrap">
+      <figure class="pth-poster">
+        <a href="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_poster_v2.png" target="_blank" rel="noopener" aria-label="Open the full-size poster"><img src="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_poster_v2_1240.jpg" width="1240" height="1754" loading="lazy"
+             alt="C-017 PT-Hybrid poster: Change one layer, fix the whole channel. A 6-layer board with only the L5–L6 dielectric changed from FR-4 to PheroTetra® PT75; eye width and swing measured in a customer system at 3.6 Gbps, 300 mm total trace length." /></a>
+        <figcaption>Tap or click the poster to open the full-size image.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pth-section pth-alt" id="pth-width" aria-label="Eye width chart">
+    <div class="pth-wrap">
+      <figure class="pth-chart pth-chart-plot">
+        <picture><source media="(max-width:600px)" srcset="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_chart_width_v2_mobile.svg"><img src="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_chart_width_v2.svg" width="1000" height="680" loading="lazy"
+             alt="Line chart of measured eye width in ps. Original (FR-4): X13 192.3, X18 170.2, X19 161.6, X20 124.5 (NG). New (L5–L6 PT75): 179.9, 176.2, 162.2, 163.2." /></picture>
+        <figcaption>Original X20: NG screenshot cursor values, No EQ.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pth-section" id="pth-swing" aria-label="Swing chart">
+    <div class="pth-wrap">
+      <figure class="pth-chart pth-chart-plot">
+        <picture><source media="(max-width:600px)" srcset="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_chart_swing_v2_mobile.svg"><img src="{{ site.baseurl }}/static/assets/img/products/pt-hybrid/c017_chart_swing_v2.svg" width="1000" height="680" loading="lazy"
+             alt="Line chart of measured swing in mV. Original (FR-4): X13 345, X18 264.4, X19 216.2, X20 134.3 (NG). New (L5–L6 PT75): 320.2, 212.8, 219, 200.4." /></picture>
+        <figcaption>Original X20: NG screenshot cursor values, No EQ.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pth-section pth-alt" id="pth-cta" aria-labelledby="pth-cta-h">
+    <div class="pth-wrap">
+      <div class="pth-cta">
+        <div>
+          <h2 class="pth-h2" id="pth-cta-h">Contact Shirre Lab Corp.</h2>
+          <p>PheroTetra® PT-Hybrid · stack-up questions and samples</p>
+        </div>
+        <div class="pth-actions">
+          <a class="pth-btn pth-btn-primary" href="{{ site.baseurl }}/#contact">Contact us</a>
+          <a class="pth-btn pth-btn-ghost" href="{{ pth_pt }}"><span>About PheroTetra<sup>®</sup> FCCL</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
