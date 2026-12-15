@@ -161,6 +161,15 @@
   .esp .esp-shot-a{grid-column:auto}
   .esp .esp-cap{font-size:12px}
 }
+/* ZIF test board 3D card (model-viewer 4.4.0, self-hosted, lazy) */
+.esp .esp-deembed .esp-thumb.esp-thumb-3d{padding:12px;aspect-ratio:16/9;width:100%;align-self:start;background:#fff}
+.esp .esp-thumb.esp-thumb-3d:after{display:none}
+.esp .esp-thumb-3d model-viewer{display:block;position:absolute;top:12px;right:12px;bottom:12px;left:12px;width:auto;height:auto;border-radius:8px;background-color:#F6F8FA;background-repeat:no-repeat;background-position:center;background-size:contain;--poster-color:#F6F8FA;--progress-bar-color:#EC047C;--progress-bar-height:3px}
+.esp .esp-thumb-3d.is-near model-viewer:not(:defined){background-image:url('{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster.png')}
+@media (max-width:600px){
+  .esp .esp-deembed .esp-thumb.esp-thumb-3d{aspect-ratio:1/1}
+  .esp .esp-thumb-3d.is-near model-viewer:not(:defined){background-image:url('{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster_mobile.png')}
+}
 </style>
 <div class="container">
   <div class="row"> <div class="col-xs-12 text-left"> <h1><span class="title-section">{{section.name}}</span></h1> </div> </div>
@@ -216,6 +225,35 @@
           <p class="esp-eyebrow">Calibration board</p>
           <h2 class="esp-h">TRL and 2x-Thru standards on PheroTetra<sup>®</sup> FCCL</h2>
           <p class="esp-p">TRL standards (Thru, Reflect, Lines) and a 2x-Thru on PheroTetra<sup>®</sup> FCCL. Schematic, not to scale.</p>
+        </div>
+      </article>
+      <article class="esp-card esp-deembed" id="esp-zif-cb-3d">
+        <div class="esp-thumb esp-thumb-3d">
+          <model-viewer id="esp-zif-cb-viewer"
+            src="{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1.glb"
+            poster="{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster.png"
+            alt="ZIF test board (v0), interactive 3D model"
+            reveal="auto"
+            camera-controls
+            touch-action="pan-y"
+            auto-rotate
+            auto-rotate-delay="1500"
+            rotation-per-second="14deg"
+            interaction-prompt="none"
+            disable-zoom
+            camera-orbit="40.8deg 54.7deg 82%"
+            min-camera-orbit="auto 8deg auto"
+            max-camera-orbit="auto 100deg auto"
+            field-of-view="24deg"
+            environment-image="neutral"
+            exposure="1.05"
+            shadow-intensity="1"
+            shadow-softness="1"></model-viewer>
+        </div>
+        <div class="esp-body">
+          <p class="esp-eyebrow">ZIF test board</p>
+          <h2 class="esp-h">ZIF test board (v0) — interactive 3D view</h2>
+          <p class="esp-p">Illustrative 3D model. Drag to rotate.</p>
         </div>
       </article>
       <article class="esp-card esp-deembed" id="esp-benefits-p3">
@@ -392,6 +430,33 @@ var card=document.getElementById('esp-benefits');var more=document.getElementByI
 if(card&&more){var details=[].slice.call(card.querySelectorAll('.esp-benefit-detail'));
 function setOpen(open){card.classList.toggle('esp-benefits-open',open);more.setAttribute('aria-expanded',open?'true':'false');more.textContent=open?'Show less':'Learn more';details.forEach(function(d){d.setAttribute('aria-hidden',open?'false':'true')})}
 more.addEventListener('click',function(){setOpen(more.getAttribute('aria-expanded')!=='true')});setOpen(false);}
+})();
+</script>
+<script>
+/* ZIF test board 3D card: poster + self-hosted model-viewer 4.4.0 (module) only when the card nears the viewport; hidden tab panels never intersect */
+(function () {
+  var card = document.getElementById('esp-zif-cb-3d');
+  var viewer = document.getElementById('esp-zif-cb-viewer');
+  if (!card || !viewer) return;
+  var BASE = '{{ site.baseurl }}/static/assets/3d/';
+  if (window.matchMedia('(max-width:600px)').matches) {
+    viewer.setAttribute('poster', BASE + 'engineering-support/zif_cb_v1_poster_mobile.png');
+    viewer.setAttribute('camera-orbit', '40.8deg 54.7deg 112%');
+  }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) viewer.removeAttribute('auto-rotate');
+  var started = false;
+  function start() {
+    if (started) return; started = true;
+    card.querySelector('.esp-thumb-3d').classList.add('is-near');
+    self.ModelViewerElement = self.ModelViewerElement || {};
+    self.ModelViewerElement.dracoDecoderLocation = BASE + 'lib/draco-1.5.6/';
+    var s = document.createElement('script'); s.type = 'module'; s.src = BASE + 'lib/model-viewer-4.4.0/model-viewer.min.js';
+    document.head.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { start(); io.disconnect(); } }, { rootMargin: '400px' });
+    io.observe(card);
+  } else { start(); }
 })();
 </script>
 <!-- END eng-support -->
