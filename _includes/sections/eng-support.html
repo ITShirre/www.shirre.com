@@ -166,6 +166,8 @@
 .esp .esp-thumb.esp-thumb-3d:after{display:none}
 .esp .esp-thumb-3d model-viewer{display:block;position:absolute;top:12px;right:12px;bottom:12px;left:12px;width:auto;height:auto;border-radius:8px;background-color:#F6F8FA;background-repeat:no-repeat;background-position:center;background-size:contain;--poster-color:#F6F8FA;--progress-bar-color:#EC047C;--progress-bar-height:3px}
 .esp .esp-thumb-3d.is-near model-viewer:not(:defined){background-image:url('{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster.png')}
+#esp-zif-cb-3d .esp-zif-purpose{margin-bottom:8px}
+#esp-zif-cb-3d .esp-zif-note{margin-bottom:0;font-size:14px;color:#5D6A73}
 @media (max-width:600px){
   .esp .esp-deembed .esp-thumb.esp-thumb-3d{aspect-ratio:1/1}
   .esp .esp-thumb-3d.is-near model-viewer:not(:defined){background-image:url('{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster_mobile.png')}
@@ -232,7 +234,7 @@
           <model-viewer id="esp-zif-cb-viewer"
             src="{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1.glb"
             poster="{{ site.baseurl }}/static/assets/3d/engineering-support/zif_cb_v1_poster.png"
-            alt="ZIF test board (v0), interactive 3D model"
+            alt="ZIF test board (v0), interactive 3D model. Part of Shirre&#39;s engineering support and provided to partner companies. Purpose-built for USB4 Gen3 pre-compliance testing; not intended for certification testing."
             reveal="auto"
             camera-controls
             touch-action="pan-y"
@@ -253,7 +255,8 @@
         <div class="esp-body">
           <p class="esp-eyebrow">ZIF test board</p>
           <h2 class="esp-h">ZIF test board (v0) — interactive 3D view</h2>
-          <p class="esp-p">Illustrative 3D model. Drag to rotate.</p>
+          <p class="esp-p esp-zif-purpose">Part of Shirre&#39;s engineering support: we provide this fixture board to our partners. Purpose-built for USB4 Gen3 pre-compliance testing — ideal for aligning to the spec during development. Not intended for certification testing.</p>
+          <p class="esp-p esp-zif-note">Illustrative 3D model. Drag to rotate.</p>
         </div>
       </article>
       <article class="esp-card esp-deembed" id="esp-benefits-p3">
