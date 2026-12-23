@@ -12,6 +12,7 @@ layout: compress
 {{ content }}
 
 {% include index_foot.html %}
+{% if page.url == '/' %}{% include xmas-splash.html %}{% endif %}
 
 </body>
 </html>

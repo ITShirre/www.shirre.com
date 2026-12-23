@@ -1,0 +1,67 @@
+/* SHIRRE Christmas welcome splash */
+.shirre-xmas-splash[hidden] { display: none !important; }
+.shirre-xmas-splash {
+  position: fixed; inset: 0; z-index: 2147483000;
+  display: flex; align-items: center; justify-content: center;
+  background: #FFFFFF;
+  opacity: 1; transition: opacity 400ms ease;
+  overscroll-behavior: contain;
+}
+.shirre-xmas-splash.is-leaving { opacity: 0; pointer-events: none; }
+.shirre-xmas-splash__video {
+  display: block; width: 100vw; height: 100vh; max-width: 100%; max-height: 100%;
+  object-fit: contain; background: #FFFFFF; pointer-events: none;
+}
+@supports (height: 100dvh) {
+  .shirre-xmas-splash__video { width: 100dvw; height: 100dvh; }
+}
+.shirre-xmas-splash__skip {
+  position: absolute; top: max(12px, env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+  padding: 8px 16px; border: 1.5px solid #2F3D4A; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92); color: #2F3D4A;
+  font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+  cursor: pointer;
+}
+.shirre-xmas-splash__skip:hover { background: #F6F8FA; }
+.shirre-xmas-splash__skip:focus-visible { outline: 3px solid #3FB6D0; outline-offset: 2px; }
+html.shirre-xmas-splash-lock, html.shirre-xmas-splash-lock body { overflow: hidden !important; }
+@media (prefers-reduced-motion: reduce) {
+  .shirre-xmas-splash { transition: none; }
+}
+
+/* v3: sound (music) toggle, bottom-right corner */
+.shirre-xmas-splash__sound {
+  position: absolute; right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1.5px solid #EC047C; background: rgba(255, 255, 255, 0.94); color: #EC047C;
+  cursor: pointer; box-shadow: 0 2px 8px rgba(47, 61, 74, 0.12);
+}
+.shirre-xmas-splash__sound:hover { background: #F6F8FA; }
+.shirre-xmas-splash__sound:focus-visible { outline: 3px solid #3FB6D0; outline-offset: 2px; }
+.shirre-xmas-splash__sound .shirre-xmas-splash__icon { display: block; }
+.shirre-xmas-splash__sound .shirre-xmas-splash__icon--on { display: none; }
+.shirre-xmas-splash__sound[aria-pressed="true"] { background: #EC047C; color: #FFFFFF; }
+.shirre-xmas-splash__sound[aria-pressed="true"] .shirre-xmas-splash__icon--on { display: block; }
+.shirre-xmas-splash__sound[aria-pressed="true"] .shirre-xmas-splash__icon--off { display: none; }
+
+/* v11: prominent "turn on music" button, only while autoplay with sound was blocked and the video is muted */
+.shirre-xmas-splash__sound-prompt[hidden] { display: none !important; }
+.shirre-xmas-splash__sound-prompt {
+  position: absolute; left: 50%; bottom: max(20px, env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  padding: 12px 24px; border: 2px solid #EC047C; border-radius: 999px;
+  background: #EC047C; color: #FFFFFF;
+  font: 700 18px/1.2 Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+  white-space: nowrap; cursor: pointer; box-shadow: 0 4px 14px rgba(47, 61, 74, 0.22);
+  animation: shirre-xmas-prompt-in 300ms ease both;
+}
+.shirre-xmas-splash__sound-prompt:hover { background: #D00370; border-color: #D00370; }
+.shirre-xmas-splash__sound-prompt:focus-visible { outline: 3px solid #3FB6D0; outline-offset: 3px; }
+@keyframes shirre-xmas-prompt-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 480px) {
+  .shirre-xmas-splash__sound-prompt { font-size: 16px; padding: 11px 20px; bottom: max(16px, env(safe-area-inset-bottom, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shirre-xmas-splash__sound-prompt { animation: none; }
+}

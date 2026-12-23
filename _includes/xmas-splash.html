@@ -1,0 +1,25 @@
+<!-- SHIRRE Christmas welcome splash — include just before </body> (see README.md).
+     Paths below assume the assets live in /static/assets/img/xmas/ and splash.css/js in /static/…; adjust to your layout. -->
+<link rel="stylesheet" href="/static/assets/img/xmas/splash.css">
+<div id="shirre-xmas-splash" class="shirre-xmas-splash" hidden aria-hidden="true">
+  <video class="shirre-xmas-splash__video" muted playsinline webkit-playsinline preload="none"
+         disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1"
+         data-landscape="/static/assets/img/xmas/xmas-landscape.mp4"
+         data-square="/static/assets/img/xmas/xmas-square.mp4"
+         data-poster-landscape="/static/assets/img/xmas/xmas-landscape-cover.png"
+         data-poster-square="/static/assets/img/xmas/xmas-square-cover.png"></video>
+  <!-- v11: shown only if the browser blocked autoplay with sound; click = unmute and continue -->
+  <button type="button" class="shirre-xmas-splash__sound-prompt" hidden aria-label="Turn on BGM">🔊 Turn on BGM</button>
+  <button type="button" class="shirre-xmas-splash__skip" aria-label="Skip welcome animation">Skip</button>
+  <button type="button" class="shirre-xmas-splash__sound" aria-label="Turn on Christmas music" aria-pressed="false" title="Music">
+    <svg class="shirre-xmas-splash__icon shirre-xmas-splash__icon--off" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+      <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor"/>
+      <path d="M15.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    </svg>
+    <svg class="shirre-xmas-splash__icon shirre-xmas-splash__icon--on" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+      <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor"/>
+      <path d="M15 9a4 4 0 0 1 0 6m2.6-8.6a7.5 7.5 0 0 1 0 11.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    </svg>
+  </button>
+</div>
+<script src="/static/assets/img/xmas/splash.js" defer></script>
